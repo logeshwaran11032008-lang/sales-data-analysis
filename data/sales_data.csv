@@ -1,0 +1,201 @@
+date,product,category,city,quantity,sales,profit
+2026-01-02,USB-C Cable,Electronics,Chennai,2,1098,417.01
+2026-01-02,USB-C Cable,Electronics,Kochi,5,2875,826.84
+2026-01-04,Backpack,Accessories,Chennai,1,1912,599.37
+2026-01-11,Desk Lamp,Home & Kitchen,Salem,1,840,224.14
+2026-01-17,Coffee Mug,Home & Kitchen,Madurai,1,470,151.72
+2026-01-21,Backpack,Accessories,Madurai,1,1104,253.38
+2026-01-23,Wireless Mouse,Electronics,Bengaluru,2,1266,252.43
+2026-01-24,Desk Lamp,Home & Kitchen,Coimbatore,2,1856,462.7
+2026-01-26,Notebook Pack,Stationery,Hyderabad,1,233,97.91
+2026-01-27,Bluetooth Headphones,Electronics,Coimbatore,4,8784,2323.46
+2026-01-30,Wireless Mouse,Electronics,Coimbatore,4,3080,612.59
+2026-02-05,Backpack,Accessories,Hyderabad,2,3356,1002.51
+2026-02-07,Wireless Mouse,Electronics,Trichy,2,1100,207.67
+2026-02-11,Laptop Stand,Accessories,Trichy,2,2332,537.85
+2026-02-11,Bluetooth Headphones,Electronics,Madurai,1,1304,264.85
+2026-02-19,USB-C Cable,Electronics,Chennai,1,321,115.39
+2026-02-24,Water Bottle,Home & Kitchen,Madurai,3,2265,686.01
+2026-02-24,Bluetooth Headphones,Electronics,Trichy,2,3806,581.76
+2026-02-25,Notebook Pack,Stationery,Hyderabad,2,590,212.1
+2026-02-25,Laptop Stand,Accessories,Chennai,2,2864,702.38
+2026-02-25,Notebook Pack,Stationery,Hyderabad,1,219,76.28
+2026-02-28,Ballpoint Pen Set,Stationery,Coimbatore,1,236,69.77
+2026-02-28,Notebook Pack,Stationery,Madurai,2,790,280.71
+2026-03-01,Desk Lamp,Home & Kitchen,Chennai,2,1600,403.32
+2026-03-01,Wireless Mouse,Electronics,Kochi,1,751,145.64
+2026-03-02,Ballpoint Pen Set,Stationery,Madurai,4,892,313.31
+2026-03-06,Water Bottle,Home & Kitchen,Madurai,3,2046,517.94
+2026-03-07,Bluetooth Headphones,Electronics,Salem,1,1655,380.68
+2026-03-09,Wireless Mouse,Electronics,Chennai,2,1176,240.02
+2026-03-10,USB-C Cable,Electronics,Hyderabad,2,756,219.88
+2026-03-17,Wireless Mouse,Electronics,Chennai,2,1558,413.58
+2026-03-20,Ballpoint Pen Set,Stationery,Bengaluru,1,165,55.09
+2026-03-23,Water Bottle,Home & Kitchen,Coimbatore,1,525,186.05
+2026-03-26,USB-C Cable,Electronics,Kochi,1,531,155.47
+2026-03-28,Ballpoint Pen Set,Stationery,Chennai,2,468,137.16
+2026-03-31,Notebook Pack,Stationery,Trichy,4,980,440.55
+2026-03-31,Wireless Mouse,Electronics,Hyderabad,1,682,187.41
+2026-04-02,Notebook Pack,Stationery,Madurai,2,724,272.33
+2026-04-02,Water Bottle,Home & Kitchen,Chennai,4,2964,1061.85
+2026-04-05,Desk Lamp,Home & Kitchen,Chennai,3,2745,755.14
+2026-04-08,Desk Lamp,Home & Kitchen,Kochi,3,2676,676.46
+2026-04-12,Bluetooth Headphones,Electronics,Bengaluru,2,4770,1285.06
+2026-04-12,Wireless Mouse,Electronics,Salem,2,1102,290.56
+2026-04-19,USB-C Cable,Electronics,Chennai,1,440,146.68
+2026-04-20,Notebook Pack,Stationery,Madurai,1,216,93.29
+2026-04-21,Coffee Mug,Home & Kitchen,Chennai,3,1500,577.62
+2026-04-21,Laptop Stand,Accessories,Hyderabad,1,1363,354.12
+2026-04-22,Bluetooth Headphones,Electronics,Trichy,2,4830,987.92
+2026-04-23,Desk Lamp,Home & Kitchen,Madurai,2,1694,475.26
+2026-04-24,Bluetooth Headphones,Electronics,Hyderabad,1,1765,315.9
+2026-04-24,Laptop Stand,Accessories,Chennai,2,2552,691.56
+2026-04-27,Water Bottle,Home & Kitchen,Kochi,3,1350,379.11
+2026-04-28,Notebook Pack,Stationery,Madurai,2,428,143.1
+2026-04-29,USB-C Cable,Electronics,Madurai,1,511,158.99
+2026-05-01,Ballpoint Pen Set,Stationery,Chennai,1,155,44.4
+2026-05-01,Backpack,Accessories,Madurai,2,3370,1054.52
+2026-05-02,Bluetooth Headphones,Electronics,Coimbatore,1,2120,566.71
+2026-05-02,Coffee Mug,Home & Kitchen,Kochi,3,1572,490.22
+2026-05-02,Notebook Pack,Stationery,Madurai,1,231,95.0
+2026-05-04,Coffee Mug,Home & Kitchen,Kochi,1,423,157.53
+2026-05-04,Ballpoint Pen Set,Stationery,Trichy,2,306,89.67
+2026-05-06,Bluetooth Headphones,Electronics,Chennai,5,12195,2177.42
+2026-05-06,Coffee Mug,Home & Kitchen,Madurai,3,1083,392.66
+2026-05-07,Bluetooth Headphones,Electronics,Madurai,1,1557,329.4
+2026-05-08,USB-C Cable,Electronics,Bengaluru,1,318,120.45
+2026-05-09,Backpack,Accessories,Bengaluru,1,1432,424.03
+2026-05-12,Backpack,Accessories,Kochi,4,5204,1480.63
+2026-05-14,Bluetooth Headphones,Electronics,Kochi,1,1521,346.11
+2026-05-14,USB-C Cable,Electronics,Madurai,1,493,143.83
+2026-05-15,Notebook Pack,Stationery,Bengaluru,4,904,362.71
+2026-05-17,Coffee Mug,Home & Kitchen,Madurai,1,377,127.9
+2026-05-19,USB-C Cable,Electronics,Chennai,2,920,246.5
+2026-05-20,Laptop Stand,Accessories,Madurai,1,1313,405.23
+2026-05-20,Notebook Pack,Stationery,Coimbatore,1,209,90.58
+2026-05-20,Laptop Stand,Accessories,Coimbatore,2,2732,772.31
+2026-05-22,Water Bottle,Home & Kitchen,Coimbatore,2,1078,313.03
+2026-05-22,Water Bottle,Home & Kitchen,Bengaluru,1,658,172.89
+2026-05-27,Bluetooth Headphones,Electronics,Chennai,3,4392,737.81
+2026-05-28,Desk Lamp,Home & Kitchen,Bengaluru,1,899,239.54
+2026-06-01,Bluetooth Headphones,Electronics,Madurai,2,2846,703.64
+2026-06-01,Bluetooth Headphones,Electronics,Madurai,1,2392,398.16
+2026-06-03,Notebook Pack,Stationery,Salem,1,377,129.82
+2026-06-04,Laptop Stand,Accessories,Bengaluru,1,1114,294.63
+2026-06-04,Coffee Mug,Home & Kitchen,Trichy,1,443,162.76
+2026-06-09,Notebook Pack,Stationery,Coimbatore,1,228,84.18
+2026-06-10,Bluetooth Headphones,Electronics,Chennai,2,3826,801.31
+2026-06-14,Ballpoint Pen Set,Stationery,Bengaluru,1,275,88.1
+2026-06-14,Coffee Mug,Home & Kitchen,Kochi,1,397,113.16
+2026-06-15,Ballpoint Pen Set,Stationery,Madurai,1,296,107.21
+2026-06-16,Coffee Mug,Home & Kitchen,Bengaluru,1,307,113.82
+2026-06-16,Water Bottle,Home & Kitchen,Chennai,1,473,122.54
+2026-06-18,Coffee Mug,Home & Kitchen,Bengaluru,1,380,130.73
+2026-06-23,Coffee Mug,Home & Kitchen,Madurai,1,436,138.34
+2026-06-23,Coffee Mug,Home & Kitchen,Coimbatore,1,492,194.33
+2026-06-24,USB-C Cable,Electronics,Madurai,3,1053,277.9
+2026-06-26,Water Bottle,Home & Kitchen,Chennai,2,1320,314.82
+2026-06-27,Notebook Pack,Stationery,Salem,1,364,127.83
+2026-06-29,Bluetooth Headphones,Electronics,Madurai,4,5524,1370.23
+2026-06-30,Bluetooth Headphones,Electronics,Madurai,1,1579,365.81
+2026-07-09,USB-C Cable,Electronics,Coimbatore,2,906,309.63
+2026-07-15,Ballpoint Pen Set,Stationery,Chennai,4,740,231.25
+2026-07-15,Desk Lamp,Home & Kitchen,Coimbatore,2,2478,430.89
+2026-07-16,Bluetooth Headphones,Electronics,Trichy,2,3156,827.89
+2026-07-22,Wireless Mouse,Electronics,Coimbatore,2,1686,455.02
+2026-07-25,USB-C Cable,Electronics,Madurai,4,1840,518.68
+2026-07-25,Notebook Pack,Stationery,Trichy,2,474,152.81
+2026-07-25,Coffee Mug,Home & Kitchen,Coimbatore,2,758,218.2
+2026-07-26,Wireless Mouse,Electronics,Hyderabad,1,803,148.37
+2026-07-30,Laptop Stand,Accessories,Salem,2,1998,417.77
+2026-07-30,Wireless Mouse,Electronics,Bengaluru,2,1828,412.67
+2026-07-30,Notebook Pack,Stationery,Bengaluru,1,219,85.72
+2026-08-03,Notebook Pack,Stationery,Salem,3,765,285.52
+2026-08-04,Bluetooth Headphones,Electronics,Madurai,1,2403,376.72
+2026-08-04,Coffee Mug,Home & Kitchen,Madurai,4,1844,707.61
+2026-08-05,Bluetooth Headphones,Electronics,Coimbatore,3,4359,904.96
+2026-08-06,Ballpoint Pen Set,Stationery,Coimbatore,1,247,98.67
+2026-08-09,Wireless Mouse,Electronics,Chennai,3,2718,806.33
+2026-08-11,Bluetooth Headphones,Electronics,Madurai,2,3676,1015.85
+2026-08-12,Ballpoint Pen Set,Stationery,Coimbatore,1,238,80.25
+2026-08-15,Notebook Pack,Stationery,Coimbatore,1,218,96.3
+2026-08-15,USB-C Cable,Electronics,Trichy,1,590,202.46
+2026-08-17,Notebook Pack,Stationery,Chennai,2,676,241.05
+2026-08-18,Notebook Pack,Stationery,Bengaluru,1,239,96.73
+2026-08-21,Ballpoint Pen Set,Stationery,Chennai,1,202,75.51
+2026-08-21,Wireless Mouse,Electronics,Chennai,1,904,230.53
+2026-08-22,Wireless Mouse,Electronics,Madurai,3,2985,592.59
+2026-08-24,Water Bottle,Home & Kitchen,Coimbatore,2,1464,385.34
+2026-08-28,Backpack,Accessories,Kochi,2,3854,906.32
+2026-08-29,Water Bottle,Home & Kitchen,Chennai,2,1204,390.06
+2026-08-30,Wireless Mouse,Electronics,Hyderabad,2,1934,489.71
+2026-08-31,Coffee Mug,Home & Kitchen,Madurai,1,409,123.99
+2026-09-01,Ballpoint Pen Set,Stationery,Bengaluru,2,592,181.87
+2026-09-06,Wireless Mouse,Electronics,Kochi,2,1242,329.35
+2026-09-07,Coffee Mug,Home & Kitchen,Madurai,1,460,162.22
+2026-09-09,Wireless Mouse,Electronics,Madurai,1,744,173.25
+2026-09-12,Coffee Mug,Home & Kitchen,Hyderabad,3,1071,365.27
+2026-09-13,Laptop Stand,Accessories,Hyderabad,2,2340,517.01
+2026-09-18,Wireless Mouse,Electronics,Madurai,2,1688,478.41
+2026-09-18,Laptop Stand,Accessories,Kochi,2,1854,402.88
+2026-09-22,Laptop Stand,Accessories,Chennai,1,920,265.19
+2026-09-22,Backpack,Accessories,Madurai,2,2998,772.66
+2026-09-27,Wireless Mouse,Electronics,Madurai,1,684,165.25
+2026-09-28,Coffee Mug,Home & Kitchen,Coimbatore,1,437,158.76
+2026-09-29,USB-C Cable,Electronics,Kochi,2,958,340.5
+2026-09-30,Water Bottle,Home & Kitchen,Madurai,2,1360,335.13
+2026-10-02,Wireless Mouse,Electronics,Hyderabad,1,649,181.41
+2026-10-02,Desk Lamp,Home & Kitchen,Salem,1,1294,257.13
+2026-10-03,Ballpoint Pen Set,Stationery,Kochi,2,398,131.73
+2026-10-03,Water Bottle,Home & Kitchen,Coimbatore,3,2106,553.76
+2026-10-04,Wireless Mouse,Electronics,Hyderabad,2,1482,309.97
+2026-10-04,Coffee Mug,Home & Kitchen,Chennai,2,736,275.68
+2026-10-05,Laptop Stand,Accessories,Madurai,3,3891,1306.31
+2026-10-05,Laptop Stand,Accessories,Madurai,2,2818,827.96
+2026-10-09,Wireless Mouse,Electronics,Trichy,2,1012,299.83
+2026-10-14,Backpack,Accessories,Chennai,2,2314,716.43
+2026-10-15,Notebook Pack,Stationery,Bengaluru,1,348,125.25
+2026-10-16,Ballpoint Pen Set,Stationery,Madurai,1,267,81.55
+2026-10-16,Backpack,Accessories,Madurai,1,1570,450.62
+2026-10-19,Ballpoint Pen Set,Stationery,Chennai,1,232,70.87
+2026-10-19,Backpack,Accessories,Coimbatore,2,2620,728.26
+2026-10-23,Bluetooth Headphones,Electronics,Madurai,1,2363,638.78
+2026-10-24,Ballpoint Pen Set,Stationery,Chennai,1,203,71.37
+2026-10-27,Backpack,Accessories,Madurai,3,4764,1111.22
+2026-10-29,Desk Lamp,Home & Kitchen,Coimbatore,1,901,249.19
+2026-10-30,USB-C Cable,Electronics,Madurai,3,1050,345.34
+2026-11-02,Desk Lamp,Home & Kitchen,Coimbatore,5,4050,1033.72
+2026-11-03,USB-C Cable,Electronics,Madurai,4,1824,521.51
+2026-11-06,Bluetooth Headphones,Electronics,Chennai,2,3678,793.36
+2026-11-07,Ballpoint Pen Set,Stationery,Bengaluru,1,190,78.86
+2026-11-07,Ballpoint Pen Set,Stationery,Trichy,3,738,253.19
+2026-11-09,Desk Lamp,Home & Kitchen,Madurai,3,3045,600.02
+2026-11-10,Coffee Mug,Home & Kitchen,Hyderabad,1,531,176.39
+2026-11-13,Backpack,Accessories,Chennai,1,1070,199.46
+2026-11-18,Ballpoint Pen Set,Stationery,Chennai,1,297,98.33
+2026-11-23,Bluetooth Headphones,Electronics,Chennai,1,2251,601.37
+2026-11-24,Wireless Mouse,Electronics,Bengaluru,1,570,152.97
+2026-11-25,Ballpoint Pen Set,Stationery,Kochi,1,234,73.5
+2026-11-26,Desk Lamp,Home & Kitchen,Madurai,2,2420,531.62
+2026-11-28,Wireless Mouse,Electronics,Bengaluru,4,2612,673.66
+2026-12-01,Notebook Pack,Stationery,Salem,2,736,232.24
+2026-12-02,Wireless Mouse,Electronics,Coimbatore,1,986,210.58
+2026-12-04,Bluetooth Headphones,Electronics,Chennai,3,5610,1097.59
+2026-12-04,Laptop Stand,Accessories,Madurai,3,2847,958.28
+2026-12-05,Coffee Mug,Home & Kitchen,Madurai,1,356,123.58
+2026-12-06,Water Bottle,Home & Kitchen,Trichy,1,417,100.16
+2026-12-08,Notebook Pack,Stationery,Coimbatore,1,392,170.02
+2026-12-13,Water Bottle,Home & Kitchen,Coimbatore,2,830,186.56
+2026-12-13,Notebook Pack,Stationery,Madurai,4,1396,481.44
+2026-12-13,Water Bottle,Home & Kitchen,Kochi,4,2736,762.04
+2026-12-18,USB-C Cable,Electronics,Hyderabad,2,660,204.42
+2026-12-19,Ballpoint Pen Set,Stationery,Chennai,1,221,83.63
+2026-12-20,Bluetooth Headphones,Electronics,Chennai,5,10315,2134.72
+2026-12-20,Backpack,Accessories,Coimbatore,3,4785,1231.44
+2026-12-20,USB-C Cable,Electronics,Coimbatore,4,1936,512.85
+2026-12-23,Desk Lamp,Home & Kitchen,Kochi,2,2594,471.26
+2026-12-23,USB-C Cable,Electronics,Chennai,1,301,115.55
+2026-12-23,Backpack,Accessories,Chennai,2,2314,703.36
+2026-12-26,Backpack,Accessories,Trichy,2,2348,598.22
+2026-12-26,Wireless Mouse,Electronics,Trichy,3,2343,624.41
+2026-12-27,Coffee Mug,Home & Kitchen,Coimbatore,2,1060,269.6
